@@ -1,0 +1,12 @@
+[
+  "When would you choose a prompt agent, a workflow agent, or a hosted agent? [basic]",
+  "Can I integrate Microsoft Fabric data into Microsoft Foundry? [basic]",
+  "Design an agent service that executes a multi-step task with a tool called verification? [intermediate]",
+  "Build a RG pipeline over SharePoint content with role-level access control? [intermediate]",
+  "How is prompt injection handled and how do we ensure no malicious code is running from prompt injection? [advanced]",
+  "How would you evaluate latency versus accuracy trade-offs across multiple models? [advanced]",
+  "How do Foundry agent service and Microsoft agent framework relate? [intermediate]",
+  "Design a govern tool layout for 20 agents across three teams? [advanced]",
+  "How would you design long-term memory for an enterprise agent including P2 and deletion? [advanced]",
+  "How do you securely connect a knowledge base to an agent? [advanced]"
+]

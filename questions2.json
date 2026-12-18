@@ -1,0 +1,11 @@
+[
+  "What is LangChain and why is it used? [basic]",
+  "What is a prompt template in LangChain? [basic]",
+  "What is a chain in LangChain? [intermediate]",
+  "What is the difference between a simple chain, sequential chain, router chain, and retrieval chain? [intermediate]",
+  "What is embedding? [intermediate]",
+  "What is the output parser in LangChain? [intermediate]",
+  "What is memory in LangChain? [intermediate]",
+  "When could you use conversation summary memory? [scenario]",
+  "What is retrieval augmented generation (RAG)? [advanced]"
+]

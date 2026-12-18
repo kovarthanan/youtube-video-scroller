@@ -1,0 +1,14 @@
+[
+  "Explain one of your generative AI problems? [basic]",
+  "What are embeddings and how do you choose the best embedding for your use case? [intermediate]",
+  "How to choose the best large language model for your use case? [intermediate]",
+  "How do we take care of the chunks when you are using financial data sets? [intermediate]",
+  "How to evaluate a rag-based AI model or a rag-based solution? [advanced]",
+  "What is the difference between rag and fine-tuning models? Do you have some experience working on fine-tuning models? [intermediate]",
+  "Explain one of your multi-agent systems that you have built and what were the challenges that you faced? [scenario]",
+  "What is tool calling and how do we create tools? [intermediate]",
+  "What is the difference between LangChain, LangGraph, and LangSmith? [intermediate]",
+  "Have you ever deployed an agent AKI solution? [basic]",
+  "What are the hiccups in deploying an agent decay solution? [scenario]",
+  "Walk me through guardrails. Have you implemented guardrails in one of your use cases? [scenario]"
+]
