@@ -1,0 +1,7 @@
+.env
+.git
+transcripts/
+data/
+__pycache__/
+*.json
+questions.md
