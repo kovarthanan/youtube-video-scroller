@@ -1,0 +1,23 @@
+services:
+  yt-helper:
+    build: .
+    container_name: yt-helper
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+      - ./transcripts:/app/transcripts
+    networks:
+      - traefik
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=n8n-o6uv_default
+      - traefik.http.routers.yt-helper.rule=Host(`yt.kovarthanan.tech`)
+      - traefik.http.routers.yt-helper.entrypoints=websecure
+      - traefik.http.routers.yt-helper.tls.certresolver=letsencrypt
+      - traefik.http.services.yt-helper.loadbalancer.server.port=8501
+
+networks:
+  traefik:
+    name: n8n-o6uv_default
+    external: true
